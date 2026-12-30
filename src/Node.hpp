@@ -13,16 +13,15 @@ struct Edge {
 
 struct DijkstraResult {
     int destination;
-    int distance;
+    long long distance;  
 };
 
 struct Node {
     int number;
     bool visited = false;
+    long long tempDistance = -1;  
     DynamicList<Edge> edges;
 
-    // Cached distances from this node; valid only if
-    // dijkstraCacheVersion == the graph's current version.
     DynamicList<DijkstraResult> dijkstraResults;
     int dijkstraCacheVersion = -1;
 
