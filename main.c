@@ -62,7 +62,7 @@ static void push (List *l, void *value) {}
 
 static void clearList (List *l, int freeValue) {}
 
-static int removeFirst() {}  
+static int removeFirst () {}  
 
 static int edgeTo (void *v, Node *n) {}
 
@@ -71,28 +71,24 @@ static int memberTo (void *v, Node *n) {}
 
 
 
-static unsigned hashId(int id) {}
+static unsigned hashId (int id) {}
 
-static Node *findNode(Graph *g, int id){}
+static Node *findNode (Graph *g, int id) {}
 
-static int addNode(Graph *g, int id){}
+static int addNode (Graph *g, int id) {}
 
-static Edge *findEdge(Node *a, Node *b){}
+static Edge *findEdge (Node *a, Node *b) {}
 
-static void newHalf (Node *from, Node *t, long long cost){
+static void newHalf (Node *from, Node *t, long long cost) {}
 
-}
+static int addEdge (Graph *g,Node *a,Node *b, long long cost) {}
 
-static int addEdge(Graph *g,Node *a,Node *b, long long cost){}
-
-static int changeEdge(Graph *g, Node *a, Node *b, long long cost, int closed){
-
-}
+static int changeEdge (Graph *g, Node *a, Node *b, long long cost, int closed) {}
 
 
 
 
-static void dfs(Node *n, List *order){}
+static void dfs (Node *n, List *order) {}
 
 
 
@@ -104,7 +100,7 @@ static void dfs(Node *n, List *order){}
 
 
 
-int main(void){
+int main (void) {
 
     return 0;
 }
